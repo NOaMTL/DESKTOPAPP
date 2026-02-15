@@ -1,0 +1,14 @@
+C:\ALTIS\CACP\DESKTOPAPP\bin\Debug\net8.0-windows\DESKTOPAPP.exe
+C:\ALTIS\CACP\DESKTOPAPP\bin\Debug\net8.0-windows\DESKTOPAPP.deps.json
+C:\ALTIS\CACP\DESKTOPAPP\bin\Debug\net8.0-windows\DESKTOPAPP.runtimeconfig.json
+C:\ALTIS\CACP\DESKTOPAPP\bin\Debug\net8.0-windows\DESKTOPAPP.dll
+C:\ALTIS\CACP\DESKTOPAPP\bin\Debug\net8.0-windows\DESKTOPAPP.pdb
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\DESKTOPAPP.GeneratedMSBuildEditorConfig.editorconfig
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\DESKTOPAPP.AssemblyInfoInputs.cache
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\DESKTOPAPP.AssemblyInfo.cs
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\DESKTOPAPP.csproj.CoreCompileInputs.cache
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\DESKTOPAPP.dll
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\refint\DESKTOPAPP.dll
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\DESKTOPAPP.pdb
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\DESKTOPAPP.genruntimeconfig.cache
+C:\ALTIS\CACP\DESKTOPAPP\obj\Debug\net8.0-windows\ref\DESKTOPAPP.dll
